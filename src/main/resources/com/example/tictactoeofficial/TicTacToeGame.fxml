@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="690.0" prefWidth="676.0" style="-fx-background-color: linear-gradient(to bottom right, #2c2f33 0%, #0f2027 40%, #ff1e1e 70%, #fddb3a 100%); -fx-border-style: segments(100,100); -fx-padding: 12;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tictactoeofficial.TicTacToeController">
+    <children>
+        <GridPane alignment="CENTER" gridLinesVisible="true" hgap="2.5" layoutX="189.0" layoutY="187.0" maxHeight="300.0" maxWidth="400.0" prefHeight="291.0" prefWidth="312.0" style="-fx-border-color: black;" vgap="2.5">
+            <columnConstraints>
+                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            </rowConstraints>
+            <children>
+                <Button fx:id="notekey1" mnemonicParsing="false" prefHeight="118.0" prefWidth="132.0" style="-fx-background-color: crimson red;" text="notekey1" GridPane.halignment="CENTER" />
+                <Button fx:id="notekey2" mnemonicParsing="false" prefHeight="118.0" prefWidth="104.0" style="-fx-background-color: plum;" text="notekey2" textFill="#323613" GridPane.columnIndex="1" GridPane.halignment="CENTER" />
+                <Button fx:id="notekey3" mnemonicParsing="false" prefHeight="130.0" prefWidth="104.0" style="-fx-background-color: lime green;" text="notekey3" GridPane.columnIndex="2" GridPane.halignment="CENTER" />
+                <Button fx:id="notekey4" mnemonicParsing="false" prefHeight="150.0" prefWidth="104.0" style="-fx-background-color: salmon;" text="notekey4" GridPane.halignment="CENTER" GridPane.rowIndex="1" />
+                <Button fx:id="notekey5" mnemonicParsing="false" prefHeight="134.0" prefWidth="104.0" style="-fx-background-color: white;" text="notekey5" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="1" />
+                <Button fx:id="notekey6" mnemonicParsing="false" prefHeight="138.0" prefWidth="104.0" style="-fx-background-color: #00ccff;;" text="notekey6" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="1" />
+                <Button fx:id="notekey7" mnemonicParsing="false" prefHeight="134.0" prefWidth="104.0" style="-fx-background-color: silver;" text="notekey7" GridPane.halignment="CENTER" GridPane.rowIndex="2" />
+                <Button fx:id="notekey8" mnemonicParsing="false" prefHeight="106.0" prefWidth="104.0" style="-fx-background-color: magenta;" text="notekey8" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="2" />
+                <Button fx:id="notekey9" mnemonicParsing="false" prefHeight="147.0" prefWidth="104.0" style="-fx-background-color: cyan;" text="notekey9" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="2" />
+            </children>
+        </GridPane>
+        <Button layoutX="278.0" layoutY="531.0" mnemonicParsing="false" onAction="#gameRestart" prefHeight="25.0" prefWidth="135.0" style="-fx-background-color: #FFC300;" text="Restart Game">
+            <font>
+                <Font name="Times New Roman" size="18.0" />
+            </font></Button>
+        <Text fx:id="checkWinner" fill="#070606" fontSmoothingType="LCD" layoutX="164.0" layoutY="123.0" strokeType="OUTSIDE" strokeWidth="50.0" style="-fx-font-size: 52px; -fx-font-weight: 900; -fx-fill: linear-gradient(from 0% 0% to 100% 0%, #ff0000, #ffd700);" text="TIC-TAC-TOE" textAlignment="CENTER" wrappingWidth="362.0">
+            <font>
+                <Font name="System Bold" size="50.0" />
+            </font></Text>
+    </children>
+</AnchorPane>
